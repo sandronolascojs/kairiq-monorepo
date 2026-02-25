@@ -1,0 +1,24 @@
+{
+  "name": "@kairiq-monorepo/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@kairiq-monorepo/db": "workspace:*",
+    "@kairiq-monorepo/env": "workspace:*",
+    "better-auth": "catalog:",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@kairiq-monorepo/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

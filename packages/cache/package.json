@@ -1,0 +1,21 @@
+{
+  "name": "@kairiq-monorepo/cache",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {
+    "@kairiq-monorepo/types": "workspace:*"
+  },
+  "devDependencies": {
+    "@kairiq-monorepo/config": "workspace:*",
+    "@cloudflare/workers-types": "catalog:",
+    "typescript": "catalog:"
+  }
+}

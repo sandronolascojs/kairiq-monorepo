@@ -1,0 +1,3 @@
+{
+  "extends": "@kairiq-monorepo/config/tsconfig.base.json"
+}

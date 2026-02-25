@@ -1,0 +1,24 @@
+{
+  "name": "@kairiq-monorepo/types",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./constants": {
+      "default": "./src/constants/index.ts"
+    },
+    "./constants/*": {
+      "default": "./src/constants/*.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {},
+  "dependencies": {},
+  "devDependencies": {
+    "@kairiq-monorepo/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

@@ -1,0 +1,20 @@
+{
+	"name": "@kairiq-monorepo/scraper",
+	"type": "module",
+	"exports": {
+		".": {
+			"default": "./src/index.ts"
+		},
+		"./*": {
+			"default": "./src/*.ts"
+		}
+	},
+	"scripts": {},
+	"dependencies": {
+		"@kairiq-monorepo/types": "workspace:*"
+	},
+	"devDependencies": {
+		"@kairiq-monorepo/config": "workspace:*",
+		"typescript": "catalog:"
+	}
+}

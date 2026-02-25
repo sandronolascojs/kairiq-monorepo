@@ -1,0 +1,40 @@
+{
+	"name": "@kairiq-monorepo/api",
+	"type": "module",
+	"exports": {
+		".": {
+			"types": "./src/index.ts",
+			"default": "./src/index.ts"
+		},
+		"./services": {
+			"types": "./src/services/index.ts",
+			"default": "./src/services/index.ts"
+		}
+	},
+	"scripts": {
+		"check-types": "tsc --noEmit"
+	},
+	"dependencies": {
+		"@kairiq-monorepo/auth": "workspace:*",
+		"@kairiq-monorepo/cache": "workspace:*",
+		"@kairiq-monorepo/db": "workspace:*",
+		"@kairiq-monorepo/env": "workspace:*",
+		"@kairiq-monorepo/scraper": "workspace:*",
+		"@kairiq-monorepo/types": "workspace:*",
+		"drizzle-orm": "catalog:",
+		"@trpc/server": "catalog:",
+		"better-auth": "catalog:",
+		"hono": "catalog:",
+		"zod": "catalog:"
+	},
+	"peerDependencies": {
+		"@trpc/client": "*"
+	},
+	"devDependencies": {
+		"@cloudflare/workers-types": "catalog:",
+		"@kairiq-monorepo/config": "workspace:*",
+		"@trpc/client": "catalog:",
+		"@types/node": "^22.13.14",
+		"typescript": "catalog:"
+	}
+}

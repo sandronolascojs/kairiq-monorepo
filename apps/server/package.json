@@ -1,0 +1,34 @@
+{
+	"name": "server",
+	"type": "module",
+	"main": "src/index.ts",
+	"scripts": {
+		"build": "tsdown",
+		"check-types": "tsc -b",
+		"compile": "bun build --compile --minify --sourcemap --bytecode ./src/index.ts --outfile server"
+	},
+	"dependencies": {
+		"@hono/trpc-server": "^0.4.0",
+		"@kairiq-monorepo/api": "workspace:*",
+		"@kairiq-monorepo/auth": "workspace:*",
+		"@kairiq-monorepo/cache": "workspace:*",
+		"@kairiq-monorepo/db": "workspace:*",
+		"@kairiq-monorepo/env": "workspace:*",
+		"@kairiq-monorepo/scraper": "workspace:*",
+		"@kairiq-monorepo/types": "workspace:*",
+		"@trpc/server": "catalog:",
+		"better-auth": "catalog:",
+		"drizzle-orm": "catalog:",
+		"hono": "catalog:",
+		"zod": "catalog:"
+	},
+	"devDependencies": {
+		"@cloudflare/workers-types": "catalog:",
+		"@kairiq-monorepo/config": "workspace:*",
+		"@types/node": "^22.13.14",
+		"alchemy": "catalog:",
+		"tsdown": "^0.16.5",
+		"typescript": "catalog:",
+		"wrangler": "catalog:"
+	}
+}
